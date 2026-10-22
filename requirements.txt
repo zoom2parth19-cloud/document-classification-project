@@ -1,0 +1,7 @@
+pytesseract>=0.3.13
+opencv-python>=4.10
+pillow>=10.0
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+jupyter>=1.0

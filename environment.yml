@@ -1,0 +1,17 @@
+name: docclass
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyter
+  - opencv
+  - pillow
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - tesseract
+  - git
+  - pip
+  - pip:
+      - pytesseract>=0.3.13

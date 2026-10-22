@@ -1,0 +1,946 @@
+{
+  "specs": [
+    {
+      "file": "doc_00.png",
+      "ground_truth": "INVOICE | INVOICE NO: 10293 | DATE: 2026-01-15 | BILL TO: Acme Corp",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_01.png",
+      "ground_truth": "INVOICE NO: 10293 | DATE: 2026-01-15 | BILL TO: Acme Corp | ITEM: Widget A",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 14
+    },
+    {
+      "file": "doc_02.png",
+      "ground_truth": "DATE: 2026-01-15 | BILL TO: Acme Corp | ITEM: Widget A | QTY: 10",
+      "noise": 30,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_03.png",
+      "ground_truth": "BILL TO: Acme Corp | ITEM: Widget A | QTY: 10 | UNIT PRICE: $12.50",
+      "noise": 30,
+      "skew": 10,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_04.png",
+      "ground_truth": "ITEM: Widget A | QTY: 10 | UNIT PRICE: $12.50 | TOTAL: $125.00",
+      "noise": 60,
+      "skew": 0,
+      "low_contrast": true,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_05.png",
+      "ground_truth": "QTY: 10 | UNIT PRICE: $12.50 | TOTAL: $125.00 | RECEIPT",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 5,
+      "font_size": 20
+    },
+    {
+      "file": "doc_06.png",
+      "ground_truth": "UNIT PRICE: $12.50 | TOTAL: $125.00 | RECEIPT | STORE: FreshMart",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 12
+    },
+    {
+      "file": "doc_07.png",
+      "ground_truth": "TOTAL: $125.00 | RECEIPT | STORE: FreshMart | DATE: 2026-02-20",
+      "noise": 30,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_08.png",
+      "ground_truth": "RECEIPT | STORE: FreshMart | DATE: 2026-02-20 | TOTAL: $47.83",
+      "noise": 30,
+      "skew": 15,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_09.png",
+      "ground_truth": "STORE: FreshMart | DATE: 2026-02-20 | TOTAL: $47.83 | TAX: $3.83",
+      "noise": 60,
+      "skew": 0,
+      "low_contrast": true,
+      "blur": 5,
+      "font_size": 14
+    },
+    {
+      "file": "doc_10.png",
+      "ground_truth": "DATE: 2026-02-20 | TOTAL: $47.83 | TAX: $3.83 | PAYMENT: Credit Card",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_11.png",
+      "ground_truth": "TOTAL: $47.83 | TAX: $3.83 | PAYMENT: Credit Card | FORM 1040",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 14
+    },
+    {
+      "file": "doc_12.png",
+      "ground_truth": "TAX: $3.83 | PAYMENT: Credit Card | FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN",
+      "noise": 30,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_13.png",
+      "ground_truth": "PAYMENT: Credit Card | FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single",
+      "noise": 30,
+      "skew": 10,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_14.png",
+      "ground_truth": "FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single | INCOME: $52000",
+      "noise": 60,
+      "skew": 0,
+      "low_contrast": true,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_15.png",
+      "ground_truth": "U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single | INCOME: $52000 | TAX DUE: $0",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 5,
+      "font_size": 20
+    },
+    {
+      "file": "doc_16.png",
+      "ground_truth": "FILING STATUS: Single | INCOME: $52000 | TAX DUE: $0 | REFUND: $0",
+      "noise": 0,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 12
+    },
+    {
+      "file": "doc_17.png",
+      "ground_truth": "INCOME: $52000 | TAX DUE: $0 | REFUND: $0 | CONFIDENTIAL MEMO",
+      "noise": 30,
+      "skew": 0,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_18.png",
+      "ground_truth": "TAX DUE: $0 | REFUND: $0 | CONFIDENTIAL MEMO | TO: All Staff",
+      "noise": 30,
+      "skew": 15,
+      "low_contrast": false,
+      "blur": 0,
+      "font_size": 20
+    },
+    {
+      "file": "doc_19.png",
+      "ground_truth": "REFUND: $0 | CONFIDENTIAL MEMO | TO: All Staff | FROM: HR",
+      "noise": 60,
+      "skew": 0,
+      "low_contrast": true,
+      "blur": 5,
+      "font_size": 14
+    }
+  ],
+  "results": [
+    {
+      "file": "doc_00.png",
+      "ground_truth": "INVOICE | INVOICE NO: 10293 | DATE: 2026-01-15 | BILL TO: Acme Corp",
+      "raw_cer": 0.1343,
+      "raw_avg_conf": 96.0,
+      "raw_n_words": 10,
+      "clean_cer": 0.1343,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 95.9,
+      "clean_n_words": 10,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1343,
+      "psm": {
+        "3": {
+          "cer": 0.13432835820895522,
+          "avg_conf": 95.9,
+          "n_words": 10
+        },
+        "6": {
+          "cer": 0.13432835820895522,
+          "avg_conf": 95.9,
+          "n_words": 10
+        },
+        "11": {
+          "cer": 0.13432835820895522,
+          "avg_conf": 95.9,
+          "n_words": 10
+        },
+        "12": {
+          "cer": 0.13432835820895522,
+          "avg_conf": 95.9,
+          "n_words": 10
+        }
+      },
+      "raw_text_preview": "INVOICE\nINVOICE NO: 10293\nDATE: 2026-01-15\n\nBILL TO: Acme Corp",
+      "clean_text_preview": "INVOICE\nINVOICE NO: 10293\nDATE: 2026-01-15\n\nBILL TO: Acme Corp"
+    },
+    {
+      "file": "doc_01.png",
+      "ground_truth": "INVOICE NO: 10293 | DATE: 2026-01-15 | BILL TO: Acme Corp | ITEM: Widget A",
+      "raw_cer": 0.1216,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 12,
+      "clean_cer": 0.1216,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 93.333,
+      "clean_n_words": 12,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1216,
+      "psm": {
+        "3": {
+          "cer": 0.12162162162162163,
+          "avg_conf": 93.33333333333333,
+          "n_words": 12
+        },
+        "6": {
+          "cer": 0.12162162162162163,
+          "avg_conf": 93.33333333333333,
+          "n_words": 12
+        },
+        "11": {
+          "cer": 0.12162162162162163,
+          "avg_conf": 93.33333333333333,
+          "n_words": 12
+        },
+        "12": {
+          "cer": 0.12162162162162163,
+          "avg_conf": 93.33333333333333,
+          "n_words": 12
+        }
+      },
+      "raw_text_preview": "INVOICE NO: 10293\n\nDATE: 2026-01-15\n\nBILL TO: Acme Corp\n\nITEM: Widget A",
+      "clean_text_preview": "INVOICE NO: 10293\n\nDATE: 2026-01-15\n\nBILL TO: Acme Corp\n\nITEM: Widget A"
+    },
+    {
+      "file": "doc_02.png",
+      "ground_truth": "DATE: 2026-01-15 | BILL TO: Acme Corp | ITEM: Widget A | QTY: 10",
+      "raw_cer": 0.1406,
+      "raw_avg_conf": 95.455,
+      "raw_n_words": 11,
+      "clean_cer": 0.1406,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 91.455,
+      "clean_n_words": 11,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1406,
+      "psm": {
+        "3": {
+          "cer": 0.140625,
+          "avg_conf": 91.45454545454545,
+          "n_words": 11
+        },
+        "6": {
+          "cer": 0.140625,
+          "avg_conf": 91.45454545454545,
+          "n_words": 11
+        },
+        "11": {
+          "cer": 0.140625,
+          "avg_conf": 91.36363636363636,
+          "n_words": 11
+        },
+        "12": {
+          "cer": 0.140625,
+          "avg_conf": 91.36363636363636,
+          "n_words": 11
+        }
+      },
+      "raw_text_preview": "DATE: 2026-01-15\nBILL TO: Acme Corp\nITEM: Widget A\n\nQTY: 10",
+      "clean_text_preview": "DATE: 2026-01-15\nBILL TO: Acme Corp\nITEM: Widget A\n\nQTY: 10"
+    },
+    {
+      "file": "doc_03.png",
+      "ground_truth": "BILL TO: Acme Corp | ITEM: Widget A | QTY: 10 | UNIT PRICE: $12.50",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 0,
+      "clean_cer": 0.2273,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 78.0,
+      "clean_n_words": 12,
+      "skew_est": -9.93,
+      "best_psm": "6",
+      "best_psm_cer": 0.197,
+      "psm": {
+        "3": {
+          "cer": 0.22727272727272727,
+          "avg_conf": 78.0,
+          "n_words": 12
+        },
+        "6": {
+          "cer": 0.19696969696969696,
+          "avg_conf": 79.33333333333333,
+          "n_words": 12
+        },
+        "11": {
+          "cer": 0.24242424242424243,
+          "avg_conf": 78.25,
+          "n_words": 12
+        },
+        "12": {
+          "cer": 0.24242424242424243,
+          "avg_conf": 78.25,
+          "n_words": 12
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": "BILL TO: Acme Corp\nITEM: Widget A\nOry: 1a\n\nUNIT PRICE: $42.56"
+    },
+    {
+      "file": "doc_04.png",
+      "ground_truth": "ITEM: Widget A | QTY: 10 | UNIT PRICE: $12.50 | TOTAL: $125.00",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 0,
+      "clean_cer": 1.0,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 95.0,
+      "clean_n_words": 0,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 1.0,
+      "psm": {
+        "3": {
+          "cer": 1.0,
+          "avg_conf": 95.0,
+          "n_words": 0
+        },
+        "6": {
+          "cer": 16.516129032258064,
+          "avg_conf": 14.430985915492958,
+          "n_words": 355
+        },
+        "11": {
+          "cer": 4.983870967741935,
+          "avg_conf": 20.73170731707317,
+          "n_words": 82
+        },
+        "12": {
+          "cer": 4.403225806451613,
+          "avg_conf": 19.61111111111111,
+          "n_words": 72
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": ""
+    },
+    {
+      "file": "doc_05.png",
+      "ground_truth": "QTY: 10 | UNIT PRICE: $12.50 | TOTAL: $125.00 | RECEIPT",
+      "raw_cer": 0.1636,
+      "raw_avg_conf": 95.5,
+      "raw_n_words": 8,
+      "clean_cer": 0.1636,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 95.75,
+      "clean_n_words": 8,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1636,
+      "psm": {
+        "3": {
+          "cer": 0.16363636363636364,
+          "avg_conf": 95.75,
+          "n_words": 8
+        },
+        "6": {
+          "cer": 0.16363636363636364,
+          "avg_conf": 96.0,
+          "n_words": 8
+        },
+        "11": {
+          "cer": 0.16363636363636364,
+          "avg_conf": 95.625,
+          "n_words": 8
+        },
+        "12": {
+          "cer": 0.16363636363636364,
+          "avg_conf": 95.625,
+          "n_words": 8
+        }
+      },
+      "raw_text_preview": "QTY: 10\nUNIT PRICE: $12.50\nTOTAL: $125.00\n\nRECEIPT",
+      "clean_text_preview": "QTY: 10\nUNIT PRICE: $12.50\nTOTAL: $125.00\n\nRECEIPT"
+    },
+    {
+      "file": "doc_06.png",
+      "ground_truth": "UNIT PRICE: $12.50 | TOTAL: $125.00 | RECEIPT | STORE: FreshMart",
+      "raw_cer": 0.1406,
+      "raw_avg_conf": 85.125,
+      "raw_n_words": 8,
+      "clean_cer": 0.1406,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 84.375,
+      "clean_n_words": 8,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1406,
+      "psm": {
+        "3": {
+          "cer": 0.140625,
+          "avg_conf": 84.375,
+          "n_words": 8
+        },
+        "6": {
+          "cer": 0.140625,
+          "avg_conf": 90.5,
+          "n_words": 8
+        },
+        "11": {
+          "cer": 0.140625,
+          "avg_conf": 84.375,
+          "n_words": 8
+        },
+        "12": {
+          "cer": 0.140625,
+          "avg_conf": 84.375,
+          "n_words": 8
+        }
+      },
+      "raw_text_preview": "UNIT PRICE: $12.50\n\nTOTAL: $125.00\n\nRECEIPT\n\nSTORE: FreshMart",
+      "clean_text_preview": "UNIT PRICE: $12.50\n\nTOTAL: $125.00\n\nRECEIPT\n\nSTORE: FreshMart"
+    },
+    {
+      "file": "doc_07.png",
+      "ground_truth": "TOTAL: $125.00 | RECEIPT | STORE: FreshMart | DATE: 2026-02-20",
+      "raw_cer": 0.1452,
+      "raw_avg_conf": 94.857,
+      "raw_n_words": 7,
+      "clean_cer": 0.1452,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 94.429,
+      "clean_n_words": 7,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1452,
+      "psm": {
+        "3": {
+          "cer": 0.14516129032258066,
+          "avg_conf": 94.42857142857143,
+          "n_words": 7
+        },
+        "6": {
+          "cer": 0.14516129032258066,
+          "avg_conf": 94.57142857142857,
+          "n_words": 7
+        },
+        "11": {
+          "cer": 0.14516129032258066,
+          "avg_conf": 94.42857142857143,
+          "n_words": 7
+        },
+        "12": {
+          "cer": 0.14516129032258066,
+          "avg_conf": 94.42857142857143,
+          "n_words": 7
+        }
+      },
+      "raw_text_preview": "TOTAL: $125.00\n\nRECEIPT\n\nSTORE: FreshMart\n\nDATE: 2026-02-20",
+      "clean_text_preview": "TOTAL: $125.00\n\nRECEIPT\n\nSTORE: FreshMart\n\nDATE: 2026-02-20"
+    },
+    {
+      "file": "doc_08.png",
+      "ground_truth": "RECEIPT | STORE: FreshMart | DATE: 2026-02-20 | TOTAL: $47.83",
+      "raw_cer": 0.7377,
+      "raw_avg_conf": 29.0,
+      "raw_n_words": 8,
+      "clean_cer": 0.1639,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 91.143,
+      "clean_n_words": 7,
+      "skew_est": -14.62,
+      "best_psm": "3",
+      "best_psm_cer": 0.1639,
+      "psm": {
+        "3": {
+          "cer": 0.16393442622950818,
+          "avg_conf": 91.14285714285714,
+          "n_words": 7
+        },
+        "6": {
+          "cer": 0.18032786885245902,
+          "avg_conf": 79.85714285714286,
+          "n_words": 7
+        },
+        "11": {
+          "cer": 0.16393442622950818,
+          "avg_conf": 91.14285714285714,
+          "n_words": 7
+        },
+        "12": {
+          "cer": 0.16393442622950818,
+          "avg_conf": 91.14285714285714,
+          "n_words": 7
+        }
+      },
+      "raw_text_preview": "acca!\nstore: cresnat\npave: aon8-02\n\nOTR gat 8",
+      "clean_text_preview": "RECEIPT\n\nSTORE: FreshMart\n\nDATE. 2026-02-20\n\nTOTAL: $47.83"
+    },
+    {
+      "file": "doc_09.png",
+      "ground_truth": "STORE: FreshMart | DATE: 2026-02-20 | TOTAL: $47.83 | TAX: $3.83",
+      "raw_cer": 0.9531,
+      "raw_avg_conf": 33.0,
+      "raw_n_words": 4,
+      "clean_cer": 0.2812,
+      "clean_pipeline": "C_adaptive_deskew",
+      "clean_avg_conf": 75.111,
+      "clean_n_words": 9,
+      "skew_est": 0.0,
+      "best_psm": "11",
+      "best_psm_cer": 0.2656,
+      "psm": {
+        "3": {
+          "cer": 0.28125,
+          "avg_conf": 75.11111111111111,
+          "n_words": 9
+        },
+        "6": {
+          "cer": 0.796875,
+          "avg_conf": 25.526315789473685,
+          "n_words": 19
+        },
+        "11": {
+          "cer": 0.265625,
+          "avg_conf": 78.33333333333333,
+          "n_words": 9
+        },
+        "12": {
+          "cer": 0.265625,
+          "avg_conf": 78.33333333333333,
+          "n_words": 9
+        }
+      },
+      "raw_text_preview": "ne exe\n\nDy\nvee",
+      "clean_text_preview": "STORE. Freshhaxt\n\nDATE 2026-02-20\n\nTOTAL $47 63\n\nTAX $383"
+    },
+    {
+      "file": "doc_10.png",
+      "ground_truth": "DATE: 2026-02-20 | TOTAL: $47.83 | TAX: $3.83 | PAYMENT: Credit Card",
+      "raw_cer": 0.1324,
+      "raw_avg_conf": 96.0,
+      "raw_n_words": 9,
+      "clean_cer": 0.1324,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 96.0,
+      "clean_n_words": 9,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1324,
+      "psm": {
+        "3": {
+          "cer": 0.1323529411764706,
+          "avg_conf": 96.0,
+          "n_words": 9
+        },
+        "6": {
+          "cer": 0.1323529411764706,
+          "avg_conf": 96.0,
+          "n_words": 9
+        },
+        "11": {
+          "cer": 0.1323529411764706,
+          "avg_conf": 96.0,
+          "n_words": 9
+        },
+        "12": {
+          "cer": 0.1323529411764706,
+          "avg_conf": 96.0,
+          "n_words": 9
+        }
+      },
+      "raw_text_preview": "DATE: 2026-02-20\nTOTAL: $47.83\nTAX: $3.83\n\nPAYMENT: Credit Card",
+      "clean_text_preview": "DATE: 2026-02-20\nTOTAL: $47.83\nTAX: $3.83\n\nPAYMENT: Credit Card"
+    },
+    {
+      "file": "doc_11.png",
+      "ground_truth": "TOTAL: $47.83 | TAX: $3.83 | PAYMENT: Credit Card | FORM 1040",
+      "raw_cer": 0.1475,
+      "raw_avg_conf": 90.444,
+      "raw_n_words": 9,
+      "clean_cer": 0.1475,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 91.0,
+      "clean_n_words": 9,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1475,
+      "psm": {
+        "3": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 91.0,
+          "n_words": 9
+        },
+        "6": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 91.0,
+          "n_words": 9
+        },
+        "11": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 91.0,
+          "n_words": 9
+        },
+        "12": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 91.0,
+          "n_words": 9
+        }
+      },
+      "raw_text_preview": "TOTAL: $47.83\n\nTAX: $3.83\n\nPAYMENT: Credit Card\n\nFORM 1040",
+      "clean_text_preview": "TOTAL: $47.83\n\nTAX: $3.83\n\nPAYMENT: Credit Card\n\nFORM 1040"
+    },
+    {
+      "file": "doc_12.png",
+      "ground_truth": "TAX: $3.83 | PAYMENT: Credit Card | FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN",
+      "raw_cer": 0.1111,
+      "raw_avg_conf": 95.75,
+      "raw_n_words": 12,
+      "clean_cer": 0.1111,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 94.583,
+      "clean_n_words": 12,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1111,
+      "psm": {
+        "3": {
+          "cer": 0.1111111111111111,
+          "avg_conf": 94.58333333333333,
+          "n_words": 12
+        },
+        "6": {
+          "cer": 0.1111111111111111,
+          "avg_conf": 95.66666666666667,
+          "n_words": 12
+        },
+        "11": {
+          "cer": 0.1111111111111111,
+          "avg_conf": 93.75,
+          "n_words": 12
+        },
+        "12": {
+          "cer": 0.1111111111111111,
+          "avg_conf": 93.75,
+          "n_words": 12
+        }
+      },
+      "raw_text_preview": "TAX: $3.83\n\nPAYMENT: Credit Card\n\nFORM 1040\n\nU.S. INDIVIDUAL INCOME TAX RETURN",
+      "clean_text_preview": "TAX: $3.83\nPAYMENT: Credit Card\nFORM 1040\n\nU.S. INDIVIDUAL INCOME TAX RETURN"
+    },
+    {
+      "file": "doc_13.png",
+      "ground_truth": "PAYMENT: Credit Card | FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 0.0,
+      "raw_n_words": 0,
+      "clean_cer": 0.0978,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 90.154,
+      "clean_n_words": 13,
+      "skew_est": -10.01,
+      "best_psm": "3",
+      "best_psm_cer": 0.0978,
+      "psm": {
+        "3": {
+          "cer": 0.09782608695652174,
+          "avg_conf": 90.15384615384616,
+          "n_words": 13
+        },
+        "6": {
+          "cer": 0.09782608695652174,
+          "avg_conf": 91.53846153846153,
+          "n_words": 13
+        },
+        "11": {
+          "cer": 0.10869565217391304,
+          "avg_conf": 89.0,
+          "n_words": 13
+        },
+        "12": {
+          "cer": 0.10869565217391304,
+          "avg_conf": 89.0,
+          "n_words": 13
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": "PAYMENT: Credit Card\nFORM 1040\nU.S. INDIVIDUAL INCOME TAX RETURN\n\nFILING STATUS: Single"
+    },
+    {
+      "file": "doc_14.png",
+      "ground_truth": "FORM 1040 | U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single | INCOME: $52000",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 0,
+      "clean_cer": 1.0,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 95.0,
+      "clean_n_words": 0,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 1.0,
+      "psm": {
+        "3": {
+          "cer": 1.0,
+          "avg_conf": 95.0,
+          "n_words": 0
+        },
+        "6": {
+          "cer": 13.19767441860465,
+          "avg_conf": 13.202564102564102,
+          "n_words": 390
+        },
+        "11": {
+          "cer": 3.395348837209302,
+          "avg_conf": 21.103896103896105,
+          "n_words": 77
+        },
+        "12": {
+          "cer": 3.058139534883721,
+          "avg_conf": 20.91549295774648,
+          "n_words": 71
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": ""
+    },
+    {
+      "file": "doc_15.png",
+      "ground_truth": "U.S. INDIVIDUAL INCOME TAX RETURN | FILING STATUS: Single | INCOME: $52000 | TAX DUE: $0",
+      "raw_cer": 0.1023,
+      "raw_avg_conf": 92.615,
+      "raw_n_words": 13,
+      "clean_cer": 0.1023,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 91.923,
+      "clean_n_words": 13,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1023,
+      "psm": {
+        "3": {
+          "cer": 0.10227272727272728,
+          "avg_conf": 91.92307692307692,
+          "n_words": 13
+        },
+        "6": {
+          "cer": 0.10227272727272728,
+          "avg_conf": 94.61538461538461,
+          "n_words": 13
+        },
+        "11": {
+          "cer": 0.10227272727272728,
+          "avg_conf": 94.46153846153847,
+          "n_words": 13
+        },
+        "12": {
+          "cer": 0.10227272727272728,
+          "avg_conf": 94.46153846153847,
+          "n_words": 13
+        }
+      },
+      "raw_text_preview": "U.S. INDIVIDUAL INCOME TAX RETURN\nFILING STATUS: Single\nINCOME: $52000\n\nTAX DUE: $0",
+      "clean_text_preview": "U.S. INDIVIDUAL INCOME TAX RETURN\nFILING STATUS: Single\nINCOME: $52000\n\nTAX DUE: $0"
+    },
+    {
+      "file": "doc_16.png",
+      "ground_truth": "FILING STATUS: Single | INCOME: $52000 | TAX DUE: $0 | REFUND: $0",
+      "raw_cer": 0.1385,
+      "raw_avg_conf": 87.3,
+      "raw_n_words": 10,
+      "clean_cer": 0.1538,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 89.2,
+      "clean_n_words": 10,
+      "skew_est": 0.0,
+      "best_psm": "6",
+      "best_psm_cer": 0.1385,
+      "psm": {
+        "3": {
+          "cer": 0.15384615384615385,
+          "avg_conf": 89.2,
+          "n_words": 10
+        },
+        "6": {
+          "cer": 0.13846153846153847,
+          "avg_conf": 85.3,
+          "n_words": 10
+        },
+        "11": {
+          "cer": 0.15384615384615385,
+          "avg_conf": 89.2,
+          "n_words": 10
+        },
+        "12": {
+          "cer": 0.15384615384615385,
+          "avg_conf": 89.2,
+          "n_words": 10
+        }
+      },
+      "raw_text_preview": "FILING STATUS: Single\n\nINCOME: $52000\n\n\u2018TAX DUE: $0\n\nREFUND: $0",
+      "clean_text_preview": "FILING STATUS: Single\n\nINCOME: \u00a752000\n\nTAX DUE: $0\n\nREFUND: $0"
+    },
+    {
+      "file": "doc_17.png",
+      "ground_truth": "INCOME: $52000 | TAX DUE: $0 | REFUND: $0 | CONFIDENTIAL MEMO",
+      "raw_cer": 0.1475,
+      "raw_avg_conf": 93.778,
+      "raw_n_words": 9,
+      "clean_cer": 0.1475,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 94.111,
+      "clean_n_words": 9,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.1475,
+      "psm": {
+        "3": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 94.11111111111111,
+          "n_words": 9
+        },
+        "6": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 94.11111111111111,
+          "n_words": 9
+        },
+        "11": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 94.11111111111111,
+          "n_words": 9
+        },
+        "12": {
+          "cer": 0.14754098360655737,
+          "avg_conf": 94.11111111111111,
+          "n_words": 9
+        }
+      },
+      "raw_text_preview": "INCOME: $52000\n\nTAX DUE: $0\n\nREFUND: $0\n\nCONFIDENTIAL MEMO",
+      "clean_text_preview": "INCOME: $52000\n\nTAX DUE: $0\n\nREFUND: $0\n\nCONFIDENTIAL MEMO"
+    },
+    {
+      "file": "doc_18.png",
+      "ground_truth": "TAX DUE: $0 | REFUND: $0 | CONFIDENTIAL MEMO | TO: All Staff",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 0,
+      "clean_cer": 0.15,
+      "clean_pipeline": "A_gray_otsu_deskew",
+      "clean_avg_conf": 92.9,
+      "clean_n_words": 10,
+      "skew_est": -15.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.15,
+      "psm": {
+        "3": {
+          "cer": 0.15,
+          "avg_conf": 92.9,
+          "n_words": 10
+        },
+        "6": {
+          "cer": 0.15,
+          "avg_conf": 92.9,
+          "n_words": 10
+        },
+        "11": {
+          "cer": 0.15,
+          "avg_conf": 92.9,
+          "n_words": 10
+        },
+        "12": {
+          "cer": 0.15,
+          "avg_conf": 92.9,
+          "n_words": 10
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": "TAX DUE: $0\nREFUND: $0\nCONFIDENTIAL MEMO\n\nTO: All Staff"
+    },
+    {
+      "file": "doc_19.png",
+      "ground_truth": "REFUND: $0 | CONFIDENTIAL MEMO | TO: All Staff | FROM: HR",
+      "raw_cer": 1.0,
+      "raw_avg_conf": 95.0,
+      "raw_n_words": 0,
+      "clean_cer": 0.386,
+      "clean_pipeline": "C_adaptive_deskew",
+      "clean_avg_conf": 58.3,
+      "clean_n_words": 10,
+      "skew_est": 0.0,
+      "best_psm": "3",
+      "best_psm_cer": 0.386,
+      "psm": {
+        "3": {
+          "cer": 0.38596491228070173,
+          "avg_conf": 58.3,
+          "n_words": 10
+        },
+        "6": {
+          "cer": 1.0175438596491229,
+          "avg_conf": 19.161290322580644,
+          "n_words": 31
+        },
+        "11": {
+          "cer": 0.40350877192982454,
+          "avg_conf": 63.666666666666664,
+          "n_words": 9
+        },
+        "12": {
+          "cer": 0.40350877192982454,
+          "avg_conf": 63.666666666666664,
+          "n_words": 9
+        }
+      },
+      "raw_text_preview": "",
+      "clean_text_preview": "/, REFUND $0\n\nCONFIDENTIAL MEMO\nTO an Sunt\n\nFROM HR"
+    }
+  ]
+}

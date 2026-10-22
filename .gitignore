@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python_build/
+.env
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated image data (regenerate with src/generate_corpus.py and the week scripts).
+# data/corpus/ is kept: it is the frozen test corpus the results depend on.
+data/week2/*.png
+!data/week2/template_*.png
+data/week3/*.png
+data/week4/*.png
+
+# Generated at runtime
+results/**
+logs/**
+
+# macOS
+.DS_Store
+
+# Conda
+**/envs/
